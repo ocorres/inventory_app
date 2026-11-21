@@ -9,7 +9,7 @@ let package = Package(
         .iOSApplication(name: "Inventory", targets: ["AppModule"],
             bundleIdentifier: "works.corres.inventorypilot", teamIdentifier: "",
             displayVersion: "0.1", bundleVersion: "1",
-            appIcon: .placeholder(icon: .cart), accentColor: .presetColor(.teal),
+            appIcon: .placeholder(icon: .star), accentColor: .presetColor(.blue),
             supportedDeviceFamilies: [.phone, .pad],
             supportedInterfaceOrientations: [.portrait])
     ],
